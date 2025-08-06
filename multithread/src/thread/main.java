@@ -4,14 +4,14 @@ public class main {
 
     public static void main(String[] args) {
         Counter cunterOne = new Counter();
-        Counter cunterTow = new Counter();
+        Counter cunterTwo = new Counter();
 
         CounterDescending counterDescendingOne = new CounterDescending();
 
         // All threads run concurrently (not in order), which is the nature of multithreading.
         cunterOne.start();
-        cunterTow.start();
-        // join not affect cunterOne ,cunterTow start before join
+        cunterTwo.start();
+        // join not affect cunterOne ,cunterTwo start before join
         counterDescendingOne.start();
 
         // Use join() to wait for all threads to finish
@@ -23,9 +23,9 @@ public class main {
             ex.getMessage();
         }
         
-        // if you waint cunterOne, cunterTow start after counterDescendingOne
+        // if you waint cunterOne, cunterTwo start after counterDescendingOne
         // cunterOne.start();
-        // cunterTow.start();
+        // cunterTwo.start();
         
         
         System.out.println("Main Class is :" + Thread.currentThread().getName());

@@ -14,14 +14,14 @@ public class start {
         Counter counter = new Counter(); // shared object
         
         Thread threadOne = new Thread(counter);
-        Thread threadTow = new Thread(counter);
+        Thread threadTwo = new Thread(counter);
         
         threadOne.start();
-        threadTow.start();
+        threadTwo.start();
             
         // ❗ Wait for both threads to finish
         threadOne.join();
-        threadTow.join();
+        threadTwo.join();
 
         // ✅ Now getCount() will print the correct final value
         counter.getCount();  // Should print 200 (100 from each thread)
