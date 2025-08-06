@@ -4,10 +4,10 @@ public class start {
      public static void main(String[] args) throws InterruptedException {
 //      Each thread is working on its own count variable (different objects). So you'll get:
 //        Counter cunterOne= new Counter();
-//        Counter cunterTow = new Counter();
+//        Counter cunterTwo = new Counter();
 
 //        cunterOne.start();
-//         cunterTow.start();
+//         cunterTwo.start();
   
 // To share counter between threads, the best way is:
 
